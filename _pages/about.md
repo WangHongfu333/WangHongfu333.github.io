@@ -53,7 +53,7 @@ menu: main
 中国自动化学会--系统复杂性专业委员会委员;
 国内外多个期刊审稿人，包括 65th IEEE Conference on Decision and Control (CDC 2026),
 Advances in Astronautics (AAST, 宇航学报英文版),
-《兵器装备工程学报》（中文核心），并获得《兵器装备工程学报》2019-2020年度“优秀审稿专家”称号
+《兵器装备工程学报》（中文核心），《汕头大学学报（自然科学版）》
 
 
 
